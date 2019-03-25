@@ -1,4 +1,5 @@
 ## Plusy
+* Serwer działa
 * Kod jest sformatowany
 * Wydaje się być zgodny z zasadami, zagadnienia są odpowiednio rozdzielone
 
