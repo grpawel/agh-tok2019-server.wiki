@@ -3,6 +3,7 @@
 * Wydaje się być zgodny z zasadami, zagadnienia są odpowiednio rozdzielone
 
 ## Minusy
+* `Game.java` jednocześnie przechowuje dane gry (getter + setter do wszystkich pól) i zawiera logikę
 * Nieużywane klasy (`Result.java`)
 * Prawie nigdzie nie jest używany `final`
 * Niektóre nazwy mogłyby być zmienione (np. `SuchUserExistException` -> `UserAlreadyExistsException`)
