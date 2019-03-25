@@ -11,3 +11,4 @@
 * Niezrozumiałe błędy pokazywane są użytkownikowi: `Nie ma użytkownika z ciasteczkiem = E10BE28E8F084118C5B7C02E7BF3A234`
 * Konieczność skonfigurowania pluginów do Lomboka
 * Szablony html mogłyby mieć wydzieloną wspólną część zawierającą np. biblioteki
+* Niepotrzebne (w złym miejscu) dodawanie treści wyjątku, kiedy nazwa wskazuje co on oznacza (np. ` new SuchUserExistException("Użytkownika = " + name + " już istnieje")`)
