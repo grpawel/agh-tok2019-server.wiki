@@ -14,3 +14,5 @@
 * Szablony html mogłyby mieć wydzieloną wspólną część zawierającą np. biblioteki
 * Niepotrzebne (w złym miejscu) dodawanie treści wyjątku, kiedy nazwa wskazuje co on oznacza (np. ` new SuchUserExistException("Użytkownika = " + name + " już istnieje")`)
 * Niespójność między grupą a grą - można zmienić na 'pokój'
+* Brak powrotu do poprzednio stworzonej gry
+* Brak walidacji na frontendzie, np. gdy nie wypełni się żadnej gry
