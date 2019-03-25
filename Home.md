@@ -7,3 +7,4 @@ Kontynuacja wcześniejszego projektu [[https://github.com/bartoszskwara/Infun-Se
 ### Zadanie do 2019-03-25
 * [[Analiza istniejącego serwera|Analiza istniejącego rozwiązania - serwer]]
 * [[Wizja zmian na serwerze]]
+* [[Wymagania]]
