@@ -1,1 +1,11 @@
-.
+## Plusy
+* Kod jest sformatowany
+* Wydaje się być zgodny z zasadami, zagadnienia są odpowiednio rozdzielone
+
+## Minusy
+* Nieużywane klasy (`Result.java`)
+* Prawie nigdzie nie jest używany `final`
+* Niektóre nazwy mogłyby być zmienione (np. `SuchUserExistException` -> `UserAlreadyExistsException`)
+* Błędy są w całości wypisywane do logu
+* Niezrozumiałe błędy pokazywane są użytkownikowi: `Nie ma użytkownika z ciasteczkiem = E10BE28E8F084118C5B7C02E7BF3A234`
+* Konieczność skonfigurowania pluginów do Lomboka
