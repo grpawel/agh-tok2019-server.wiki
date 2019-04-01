@@ -27,11 +27,20 @@
   - reszta graczy w formie np. listy z przydomkami graczy
   - uwzględnić kolory graczy
 * Ujednolicenie szaty graficznej na podstawie projektu
-* Refactor na podstawie minusów z [[Analiza istniejącego rozwiązania - serwer]]
-* Możliwość zmiany pokoju
-* Stworzenie jednego pokoju na raz
+* Refactor kodu:
+  - Podzielenie `Game.java` na klasy: przechowującą dane o grze i je przetwarzającą
+  - Usunięcie nieużywanmych klas
+  - Dodanie final do pól klas (może wymagać zmian adnotacji lomboka)
+  - Ujednolicić nazewnictwo (SuchUserExistException -> UserAlreadyExistsException)
+  - Poprawić logowanie błędów
+  - Wydzielić wspólną część szablonów zawierającą np. nagłówki
+* Możliwość usunięcia pokoju i stworzenia nowego
+  - Gracze powinni być powiadomieni o konieczności zmiany pokoju nie później niż po skończeniu gry
+  - Serwer powinien w dalszym ciągu obsługiwać wiele pokojów, stworzonych przez różnych użytkowników
+  - Użytkownik może administrować jednym serwerem na raz
 * Informacja o końcu gry i konieczności dołączenia do innego pokoju
 
 ## Wymagania niefunkcjonalne
 * Użytkownik powinien móc się znaleźć w rankingu
 * Użytkownik powinien być zachwycony wyglądem
+* Ujednolicić nazewnictwo - "gra" i "pokój" a nie "zadanie" i "gra"/"grupa"
