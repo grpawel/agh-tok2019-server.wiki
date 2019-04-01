@@ -1,18 +1,27 @@
 ## Wymagania funkcjonalne
+* **Ekran z wynikiem gry:**
+  - **pokazuje kolor gracza;**
+  - **poprawić formatowanie wyniku;**
+  - **pokazać aktualne miejsce w rankingu;**
+* **Odświeżanie strony nie powinno zmieniać gry**
+  - **Serwer ma zapamiętać grę przypisaną do użytkownika**
+* **Refactor kodu:**
+  - Podzielenie `Game.java` na klasy: przechowującą dane o grze i je przetwarzającą
+  - Usunięcie nieużywanmych klas
+  - Dodanie final do pól klas (może wymagać zmian adnotacji lomboka)
+  - Ujednolicić nazewnictwo (SuchUserExistException -> UserAlreadyExistsException)
+  - Poprawić logowanie błędów
+  - Wydzielić wspólną część szablonów zawierającą np. nagłówki
+
 * Przypisać kolor do gracza
   - wyświetlić na ekranie wyników danej gry
   - ekran wyników pokazuje kolory odpowiednich graczy
-*** Ekran z wynikiem gry:**
-  **- pokazuje kolor gracza;**
-  **- poprawić formatowanie wyniku;**
-  **- pokazać aktualne miejsce w rankingu;**
+
 * Dodać możliwość wybrania pokoju poprzez parametr URL
 * Kody QR z WiFi i z adresem strony
   - wyświetlone na cały ekran obok siebie;
   - mniejsze, jednocześnie z rankingiem;
   - tekst z zawartością - adres strony lub nazwa i hasło Wi-Fi;
-*** Odświeżanie strony nie powinno zmieniać gry**
-  **- Serwer ma zapamiętać grę przypisaną do użytkownika**
 * Poprawienie listy gier przy tworzeniu pokoju
   - Poprawienie wyglądu
   - Dodanie miniatur
@@ -29,13 +38,6 @@
   - reszta graczy w formie np. listy z przydomkami graczy
   - uwzględnić kolory graczy
 * Ujednolicenie szaty graficznej na podstawie projektu
-* Refactor kodu:
-  - Podzielenie `Game.java` na klasy: przechowującą dane o grze i je przetwarzającą
-  - Usunięcie nieużywanmych klas
-  - Dodanie final do pól klas (może wymagać zmian adnotacji lomboka)
-  **- Ujednolicić nazewnictwo (SuchUserExistException -> UserAlreadyExistsException)**
-  - Poprawić logowanie błędów
-  - Wydzielić wspólną część szablonów zawierającą np. nagłówki
 * Możliwość usunięcia pokoju i stworzenia nowego
   - Gracze powinni być powiadomieni o konieczności zmiany pokoju nie później niż po skończeniu gry
   - Serwer powinien w dalszym ciągu obsługiwać wiele pokojów, stworzonych przez różnych użytkowników
