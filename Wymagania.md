@@ -42,5 +42,5 @@
 
 ## Wymagania niefunkcjonalne
 * Użytkownik powinien móc się znaleźć w rankingu
-* Użytkownik powinien być zachwycony wyglądem
+* Wygląd strony nie powinien znacząco odbiegać od obecnych standardów
 * Ujednolicić nazewnictwo - "gra" i "pokój" a nie "zadanie" i "gra"/"grupa"
