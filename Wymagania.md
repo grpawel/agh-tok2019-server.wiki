@@ -22,6 +22,7 @@
 * Poprawienie błędów pokazywanych użytkownikowi
   - Zmienić komunikaty takie jak `Nie ma użytkownika z ciasteczkiem = E10BE28E8F084118C5B7C02E7BF3A234` gdy próbuję dodać się do nieistniejącej grupy` na bardziej zrozumiałe
   - Powinny pojawiać się w odpowiednich okolicznościach
+  - Dodanie 404 dla nieistniejących endpointów
 * Zmiana wykresu wyników na bardziej czytelny 
   - pokazać top 10 graczy na wykresie
   - reszta graczy w formie np. listy z przydomkami graczy
