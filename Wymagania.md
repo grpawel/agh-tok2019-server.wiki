@@ -6,6 +6,7 @@
   - pokazuje kolor gracza;
   - poprawić formatowanie wyniku;
   - pokazać aktualne miejsce w rankingu;
+* Dodać możliwość wybrania pokoju poprzez parametr URL
 * Kody QR z WiFi i z adresem strony
   - wyświetlone na cały ekran obok siebie;
   - mniejsze, jednocześnie z rankingiem;
