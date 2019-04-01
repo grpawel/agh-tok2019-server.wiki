@@ -1,7 +1,7 @@
 ## Wymagania funkcjonalne
 * Przypisać kolor do gracza
- - wyświetlić na ekranie wyników danej gry
- - ekran wyników pokazuje kolory odpowiednich graczy
+  - wyświetlić na ekranie wyników danej gry
+  - ekran wyników pokazuje kolory odpowiednich graczy
 * Ekran z wynikiem gry:
   - pokazuje kolor gracza;
   - poprawić formatowanie wyniku;
