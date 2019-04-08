@@ -48,3 +48,7 @@
 * Użytkownik powinien móc się znaleźć w rankingu
 * Wygląd strony nie powinien znacząco odbiegać od obecnych standardów
 * Ujednolicić nazewnictwo - "gra" i "pokój" a nie "zadanie" i "gra"/"grupa"
+
+# Na 2. iterację:
+* Poprawienie listy gier przy tworzeniu pokoju
+* Wykres
