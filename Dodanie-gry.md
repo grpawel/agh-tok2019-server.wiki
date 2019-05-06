@@ -1,8 +1,7 @@
-#Dodanie gry
 ## Pliki gry
 W celu dodania nowej gry należy w `/server/src/main/resources/tasks` stworzyć folder gry z odpowiadającą jej nazwą.
 Powinny się w nim znaleźć: 
-- `config.json` - plik konfiguracyjny gry. Powinien mieć następującą strukturę:
+- `config.json` - plik konfiguracyjny gry o następującej strukturze:
 ```
 {
    "name": String, //nazwa gry
