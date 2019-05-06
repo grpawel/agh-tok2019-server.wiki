@@ -33,7 +33,6 @@ Powinny się w nim znaleźć:
         {
             "name": “String,
             "value": Any,
-            "required": Boolean
         }
         ,...
     ]
