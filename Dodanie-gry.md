@@ -39,7 +39,7 @@ Powinny się w nim znaleźć:
 }
 ```
 ## Publikacja wyniku
-`POST /{game_name}/end` - służy do wysłania wyniku po zakończeniu gry, zawartość rządania powinna być następująca
+`POST /{game_name}/end` - służy do wysłania wyniku po zakończeniu gry, zawartość żądania powinna być następująca
 ```
 {   
     "group": String,
